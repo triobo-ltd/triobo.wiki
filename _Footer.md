@@ -1,0 +1,1 @@
+Tohle je patička, která se asi objeví všude. © 2023 Umím napsat copyright, Ltd.
